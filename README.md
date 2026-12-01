@@ -20,7 +20,7 @@ Paste links, notes, or PDFs. Get action-first digest cards and a short summary o
   <a href="https://www.together.ai/">
     <img src="https://img.shields.io/badge/Together-AI-0f6fff" alt="Together AI" />
   </a>
-  <a href="https://discord.gg/gvC7ceS9YS">
+  <a href="https://render.com/discord">
     <img src="https://img.shields.io/badge/Discord-Render%20Developers-5865F2?logo=discord&logoColor=white" alt="Render Developers Discord" />
   </a>
 </p>
@@ -115,7 +115,7 @@ Default model: `meta-llama/Llama-3.3-70B-Instruct-Turbo`. PDF uploads are accept
 
 ## Learn More
 
-**Render:** [Workflows](https://render.com/docs/workflows) · [Postgres](https://render.com/docs/databases) · [Deploy button](https://render.com/docs/deploy-to-render-button) · [Discord](https://discord.gg/gvC7ceS9YS)
+**Render:** [Workflows](https://render.com/docs/workflows) · [Postgres](https://render.com/docs/databases) · [Deploy button](https://render.com/docs/deploy-to-render-button) · [Discord](https://render.com/discord)
 
 **Together AI:** [Docs](https://docs.together.ai/) · [Models](https://www.together.ai/models)
 
